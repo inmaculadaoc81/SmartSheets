@@ -45,6 +45,10 @@ export default function Laptop() {
   const totales = datos.map((f) => f.reduce((a, b) => a + b, 0));
   const total = totales.reduce((a, b) => a + b, 0);
   const maxTotal = Math.max(...totales, 1);
+  const mejor = totales.indexOf(Math.max(...totales));
+  const feb = datos.reduce((a, f) => a + f[1], 0), mar = datos.reduce((a, f) => a + f[2], 0);
+  const variacion = feb ? Math.round(((mar - feb) / feb) * 100) : 0;
+  const pctObj = Math.round((total / OBJETIVO) * 100);
 
   useEffect(() => () => { temporizadores.current.forEach(clearTimeout); }, []);
   useEffect(() => { datosRef.current = datos; }, [datos]);
@@ -118,6 +122,13 @@ export default function Laptop() {
           <div className="ss-vista">
             <h3>Buenos días, equipo</h3>
             <p>Un bot va actualizando la hoja por ti. Toca cualquier número y los totales se recalculan solos.</p>
+            <div className="ss-kpis">
+              <div className="ss-kpi"><small>Ventas del trimestre</small><strong>{eur(total)} €</strong><em className={variacion >= 0 ? "sube" : "baja"}>{variacion >= 0 ? <ArrowUp size={11} /> : <ArrowDown size={11} />}{Math.abs(variacion)} % en marzo</em></div>
+              <div className="ss-kpi"><small>Mejor tienda</small><strong>{TIENDAS[mejor]}</strong><em>{eur(totales[mejor])} €</em></div>
+              <div className="ss-kpi"><small>Objetivo del trimestre</small><strong>{pctObj} %</strong><i className="ss-prog"><b style={{ width: `${Math.min(100, pctObj)}%` }} /></i></div>
+            </div>
+            <div className="ss-hoja-g">
+              <div className="ss-hoja-col">
             <div className="ss-formula"><b>fx</b><span>{`=SUMA(B${fila + 2}:D${fila + 2})`}</span><i>{eur(totales[fila])}</i></div>
             <div className="ss-hoja" role="table" aria-label="Ventas por tienda y mes" ref={hojaRef}>
               <div className="cab" role="row"><span /> {COLUMNAS.map((c) => <span key={c}>{c}</span>)}</div>
@@ -143,6 +154,17 @@ export default function Laptop() {
                   {delta.n >= 0 ? <ArrowUp size={11} /> : <ArrowDown size={11} />}{delta.n >= 0 ? "+" : "−"}{Math.abs(delta.n)}
                 </div>
               )}
+            </div>
+              </div>
+              <aside className="ss-lado" aria-label="Resumen por tienda">
+                <small className="ss-ct">Ventas por tienda</small>
+                <div className="ss-bars mini">
+                  {totales.map((t, i) => (
+                    <div key={TIENDAS[i]}><span style={{ height: `${Math.max(8, (t / maxTotal) * 100)}%` }} className={t === maxTotal ? "top" : ""} /><em>{TIENDAS[i].slice(0, 3)}</em><b>{eur(t)}</b></div>
+                  ))}
+                </div>
+                <p className="ss-lado-pie"><i className="ss-bot-punto" />Se actualiza con la hoja</p>
+              </aside>
             </div>
           </div>
         )}
