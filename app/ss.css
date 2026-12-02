@@ -313,3 +313,14 @@
 
 .ss-hero-laptop { -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 340px), transparent calc(100% - 40px)); mask-image: linear-gradient(180deg, #000 calc(100% - 340px), transparent calc(100% - 40px)); }
 @media (max-width: 560px) { .ss-hero-laptop { -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 250px), transparent calc(100% - 30px)); mask-image: linear-gradient(180deg, #000 calc(100% - 250px), transparent calc(100% - 30px)); } }
+
+/* se corta el hueco de debajo de la tabla: el portátil se desvanece justo después de la fila «Total» */
+.ss-hero-laptop { padding-bottom: 0; -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 120px), transparent 100%); mask-image: linear-gradient(180deg, #000 calc(100% - 120px), transparent 100%); }
+.ss-hero-laptop .ss-vista { padding-bottom: 56px; }
+.ss-hero-laptop .ss-pantalla { min-height: 0; border-bottom-width: 0; }
+.ss-hero-laptop .ss-base { display: none; }
+@media (max-width: 560px) {
+  .ss-hero-laptop { -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 100px), transparent 100%); mask-image: linear-gradient(180deg, #000 calc(100% - 100px), transparent 100%); }
+  .ss-hero-laptop .ss-vista { padding-bottom: 44px; }
+}
+.ss-hero { padding-bottom: 8px; }
