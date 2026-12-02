@@ -324,3 +324,37 @@
   .ss-hero-laptop .ss-vista { padding-bottom: 44px; }
 }
 .ss-hero { padding-bottom: 8px; }
+
+/* pantallas apiladas: el tamaño no cambia al pulsar una pestaña */
+.ss-vistas { display: grid; }
+.ss-vistas > .ss-vista { grid-area: 1 / 1; min-width: 0; }
+.ss-vistas > .ss-vista[inert] { pointer-events: none; }
+.ss-tabs button { position: relative; }
+.ss-tabs button span { position: relative; z-index: 1; }
+.ss-tabs button.on { background: transparent; color: #fff; }
+.ss-tabs button:hover:not(.on) { background: #ece7fb; }
+.ss-tab-fondo { position: absolute; inset: 0; border-radius: 99px; background: var(--tinta); }
+.ss-ejemplo { display: inline-flex; align-items: center; }
+@media (min-width: 900px) { .ss-panel-g { grid-template-columns: .85fr 1.25fr 1.15fr; } }
+.ss-c .ss-bars { height: 190px; }
+.ss-feed { text-align: left; }
+.ss-feed ul { display: grid; gap: 8px; }
+.ss-feed li { display: flex; align-items: flex-start; gap: 9px; border-radius: 12px; background: #fff; padding: 9px 10px; box-shadow: 0 6px 16px rgba(70,40,170,.06); }
+.ss-feed li > span { display: flex; height: 24px; width: 24px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 8px; background: var(--lila); color: var(--v2); }
+.ss-feed li p { min-width: 0; flex: 1; font-size: 12px; line-height: 1.35; }
+.ss-feed li p b { display: block; font-weight: 600; }
+.ss-feed li p small { display: block; margin: 0; font-size: 11px; color: var(--gris); }
+.ss-feed li em { flex-shrink: 0; font-style: normal; font-size: 10.5px; color: #8a8798; font-variant-numeric: tabular-nums; }
+.ss-feed li.vacio { color: var(--gris); }
+.ss-prog.grande { height: 8px; margin-top: 16px; }
+.ss-pasos-l li { flex-wrap: wrap; }
+.ss-pasos-l li p { flex: 1; min-width: 0; font-size: 13.5px; }
+.ss-pasos-l li em { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; border-radius: 99px; background: #e6f6ea; padding: 2px 9px; font-style: normal; font-size: 11px; font-weight: 600; color: #1e7a37; white-space: nowrap; }
+.ss-ok { display: inline-flex; align-items: center; gap: 6px; }
+.ss-ok.trabajando { color: var(--v2); }
+@media (max-width: 560px) { .ss-pasos-l li em { margin-left: 34px; } .ss-c .ss-bars { height: 150px; } }
+
+.ss-feed ul { min-height: 232px; align-content: start; }
+@media (max-width: 560px) { .ss-feed ul { min-height: 226px; } }
+
+@media (max-width: 640px) { .ss-ejemplo { display: none; } }
