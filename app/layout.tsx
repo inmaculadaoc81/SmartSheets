@@ -16,8 +16,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
-  openGraph: { title: SITE_TITLE, description: SITE_DESCRIPTION, url: SITE_URL, siteName: MARCA, locale: "es_ES", type: "website" },
-  alternates: { canonical: "/" },
+  openGraph: { title: SITE_TITLE, description: SITE_DESCRIPTION, url: SITE_URL, siteName: MARCA, locale: "es_ES", type: "website", images: [{ url: "/og-compartir.png", width: 1200, height: 630, alt: "SmartSheets: automatización de procesos, Excel y ERP" }] },
+  twitter: { card: "summary_large_image", images: ["/og-compartir.png"] },
+  alternates: { canonical: "./" },
   robots: { index: true, follow: true },
 };
 

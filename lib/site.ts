@@ -1,7 +1,7 @@
 // Datos de la web de SmartSheets (excelautomatizaciones.com). Son los mismos que tiene la web publicada.
 export const MARCA = "SmartSheets";
 export const SITE_URL = "https://excelautomatizaciones.com";
-export const SITE_TITLE = "SmartSheets | Automatización de procesos, Excel y software a medida";
+export const SITE_TITLE = "SmartSheets | Automatización de procesos, Excel y ERP";
 export const SITE_DESCRIPTION = "Automatizamos la facturación, la gestión y los flujos de trabajo de tu empresa, en Excel o en tus herramientas, y creamos ERP y software a medida.";
 export const ANALYTICS_ID = "G-TWM78B0G69";
 export const PRIVACIDAD = "https://kelatos.com/privacy-policy/";
