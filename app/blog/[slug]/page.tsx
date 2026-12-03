@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- imágenes de la API del blog */
 import type { Metadata } from "next";
+import { tituloSeo, descripcionSeo } from "@/lib/seo-meta";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import TarjetaArticulo from "@/components/TarjetaArticulo";
@@ -17,8 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const a = await articulo((await params).slug);
   if (!a) return { title: "Artículo no encontrado | SmartSheets", robots: { index: false, follow: true } };
   return {
-    title: `${a.title} | SmartSheets`, description: a.description || a.title, alternates: { canonical: `/blog/${a.slug}` },
-    openGraph: { title: a.title, description: a.description, url: `/blog/${a.slug}`, type: "article", ...(a.image ? { images: [a.image] } : {}) },
+    title: tituloSeo(a.title, "SmartSheets"), description: descripcionSeo(a.description || a.title), alternates: { canonical: `/blog/${a.slug}` },
+    openGraph: { title: a.title, description: a.description, url: `/blog/${a.slug}`, type: "article", images: a.image ? [a.image] : ["/og-compartir.png"] },
   };
 }
 

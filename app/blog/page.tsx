@@ -5,7 +5,7 @@ import { listaArticulos, type Articulo } from "@/lib/blog";
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-  title: "Blog de automatización de procesos y Excel para empresas | SmartSheets",
+  title: "Blog de automatización de procesos y Excel | SmartSheets",
   description: "Guías claras de Excel: Power Query, conciliación bancaria, control de stock, informes y automatización de tareas. SmartSheets, Madrid y toda España.",
   alternates: { canonical: "/blog" },
 };
