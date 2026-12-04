@@ -3,7 +3,7 @@ import Reserva from "@/components/Reserva";
 import { Reveal } from "@/components/anim/Reveal";
 import EnVista from "@/components/cr/EnVista";
 import Formulario from "@/components/cr/Formulario";
-import Hero from "@/components/ss/Hero";
+import Hero, { PortatilBloque } from "@/components/ss/Hero";
 import { Beneficios, Casos, Cierre, Como, Marcas, Soluciones, Texto, Titulo } from "@/components/ss/Secciones";
 import { DIRECCION, MAPA, WA } from "@/lib/site";
 
@@ -19,6 +19,7 @@ export default function Home() {
   return (
     <main className="overflow-x-clip">
       <Hero />
+      <PortatilBloque />
       <Marcas />
       <Como />
       <Soluciones />

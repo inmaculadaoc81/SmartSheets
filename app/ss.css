@@ -358,3 +358,21 @@
 @media (max-width: 560px) { .ss-feed ul { min-height: 226px; } }
 
 @media (max-width: 640px) { .ss-ejemplo { display: none; } }
+
+/* ── portada con calendario ── */
+.ss-hero2 { text-align: left; padding: 112px 16px 36px; }
+.ss-hero2-in { position: relative; z-index: 1; display: grid; gap: 28px; max-width: 1240px; margin: 0 auto; }
+@media (min-width: 1024px) { .ss-hero2-in { grid-template-columns: 0.68fr 1.32fr; gap: 28px; align-items: start; } .ss-hero2 { padding: 124px 36px 44px; } }
+.ss-orbe { position: absolute; border-radius: 50%; filter: blur(70px); pointer-events: none; }
+.ss-orbe.a { width: 520px; height: 520px; left: -120px; top: -60px; background: radial-gradient(circle, rgba(154,107,255,.38), transparent 70%); }
+.ss-orbe.b { width: 560px; height: 560px; right: -140px; bottom: -160px; background: radial-gradient(circle, rgba(107,61,240,.3), transparent 70%); }
+.ss-h1-corto { margin-top: 20px; font-size: clamp(36px, 4vw, 60px); line-height: 1.05; }
+.ss-sub2h { max-width: 430px; margin-top: 18px; font-size: 16px; line-height: 1.6; color: var(--gris); }
+.ss-tarjetas { display: grid; gap: 10px; margin-top: 26px; list-style: none; padding: 0; }
+@media (min-width: 560px) { .ss-tarjetas { grid-template-columns: 1fr 1fr; } .ss-tarjetas .ancho { grid-column: 1 / -1; } }
+.ss-tarjeta { display: flex; align-items: center; gap: 12px; height: 100%; padding: 10px 14px 10px 10px; border: 1px solid rgba(255,255,255,.14); border-radius: 14px; background: rgba(24,14,60,.88); font-size: 13.5px; font-weight: 500; line-height: 1.35; color: rgba(255,255,255,.93); box-shadow: 0 10px 26px rgba(60,30,140,.18); transition: transform .25s, background .25s, border-color .25s; }
+a.ss-tarjeta:hover { transform: translateY(-2px); background: rgba(44,26,100,.94); border-color: rgba(190,160,255,.5); }
+.ss-ico { display: flex; height: 38px; width: 38px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 10px; color: #fff; background: linear-gradient(135deg, #9a6bff, #6b3df0); }
+.ss-cristal { padding: 6px; border: 1px solid rgba(255,255,255,.2); border-radius: 22px; background: rgba(24,14,60,.92); backdrop-filter: blur(18px) saturate(1.2); box-shadow: 0 30px 80px rgba(60,30,140,.35), inset 0 1px 0 rgba(255,255,255,.14); }
+.ss-portatil { margin: 28px 12px 0; padding: 0 4px; }
+.ss-portatil .ss-hero-laptop { margin-top: 0; }
