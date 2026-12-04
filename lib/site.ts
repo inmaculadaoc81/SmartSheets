@@ -15,7 +15,7 @@ export const CAL = "kelatos/30min";
 export const REDES: [string, string][] = [
   ["Instagram", "https://www.instagram.com/n8n.labs/"],
   ["YouTube", "https://www.youtube.com/@n8nlabs_madrid"],
-  ["TikTok", "https://www.tiktok.com/@n8nlabs"],
+  ["TikTok", "https://www.tiktok.com/@kelatos.bots"],
   ["X", "https://x.com/N8nLabs"],
   ["Facebook", "https://www.facebook.com/profile.php?id=61560356115236"],
   ["Snapchat", "https://www.snapchat.com/@n8nlabs"],
