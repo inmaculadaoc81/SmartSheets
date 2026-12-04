@@ -25,8 +25,8 @@ export const metadata: Metadata = {
 const FICHA = {
   "@context": "https://schema.org", "@type": "ProfessionalService", name: "SmartSheets", alternateName: "SmartSheets | Automatización de procesos y Excel", url: `${SITE_URL}/`,
   telephone: "+34 623 201 011", description: "Automatización de procesos de facturación, gestión y flujos de trabajo, en Excel o en otras herramientas, y desarrollo de ERP y software a medida para empresas.",
-  address: { "@type": "PostalAddress", streetAddress: "Calle Joaquín María López, 26", addressLocality: "Madrid", postalCode: "28015", addressCountry: "ES" },
-  areaServed: "España", geo: { "@type": "GeoCoordinates", latitude: 40.4378054, longitude: -3.7114693 }, hasMap: "https://maps.app.goo.gl/1CCekkw4CVzYMvmP6",
+  address: { "@type": "PostalAddress", streetAddress: "Calle Blasco de Garay 63, Local 2", addressLocality: "Madrid", postalCode: "28015", addressRegion: "Madrid", addressCountry: "ES" },
+  areaServed: "España", geo: { "@type": "GeoCoordinates", latitude: 40.4329, longitude: -3.7083 }, hasMap: "https://maps.google.com/?q=Calle+Blasco+de+Garay+63+Chamberí+Madrid",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

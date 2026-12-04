@@ -8,8 +8,8 @@ export const PRIVACIDAD = "https://kelatos.com/privacy-policy/";
 
 export const TELEFONO = "+34 696 66 05 98";
 export const WA = `https://api.whatsapp.com/send?phone=34696660598&text=${encodeURIComponent("¡Hola SmartSheets!")}`;
-export const DIRECCION = "C/ Joaquín María López, 26 · 28015 Madrid";
-export const MAPA = "https://maps.app.goo.gl/1CCekkw4CVzYMvmP6";
+export const DIRECCION = "C/ Blasco de Garay 63, Local 2 · Chamberí · 28015 Madrid";
+export const MAPA = "https://maps.google.com/?q=Calle+Blasco+de+Garay+63+Chamberí+Madrid";
 export const CAL = "kelatos/30min";
 
 export const REDES: [string, string][] = [
