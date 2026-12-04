@@ -6,8 +6,8 @@ export const SITE_DESCRIPTION = "Automatizamos la facturación, la gestión y lo
 export const ANALYTICS_ID = "G-TWM78B0G69";
 export const PRIVACIDAD = "https://kelatos.com/privacy-policy/";
 
-export const TELEFONO = "+34 623 201 011";
-export const WA = `https://api.whatsapp.com/send?phone=34623201011&text=${encodeURIComponent("¡Hola SmartSheets!")}`;
+export const TELEFONO = "+34 696 66 05 98";
+export const WA = `https://api.whatsapp.com/send?phone=34696660598&text=${encodeURIComponent("¡Hola SmartSheets!")}`;
 export const DIRECCION = "C/ Joaquín María López, 26 · 28015 Madrid";
 export const MAPA = "https://maps.app.goo.gl/1CCekkw4CVzYMvmP6";
 export const CAL = "kelatos/30min";

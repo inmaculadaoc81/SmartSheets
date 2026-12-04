@@ -8,7 +8,7 @@ import { Beneficios, Casos, Cierre, Como, Marcas, Soluciones, Texto, Titulo } fr
 import { DIRECCION, MAPA, WA } from "@/lib/site";
 
 const DATOS = [
-  { Icono: MessageCircle, t: "WhatsApp · 24 horas, 365 días · +34 623 201 011", h: WA },
+  { Icono: MessageCircle, t: "WhatsApp · 24 horas, 365 días · +34 696 66 05 98", h: WA },
   { Icono: Phone, t: "Atención telefónica 24 horas, 365 días · +34 623 201 011", h: "tel:+34623201011" },
   { Icono: Clock, t: "Lunes a viernes · 09:30–18:00 (sábados, domingos y festivos cerrado)" },
   { Icono: MapPin, t: DIRECCION, h: MAPA },

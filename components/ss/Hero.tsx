@@ -7,7 +7,7 @@ import Laptop from "./Laptop";
 
 type Dato = { Icono: typeof Star; t: string; h?: string; ancho?: boolean };
 const DATOS: Dato[] = [
-  { Icono: MessageCircle, t: "WhatsApp · +34 623 201 011", h: WA },
+  { Icono: MessageCircle, t: "WhatsApp · +34 696 66 05 98", h: WA },
   { Icono: Phone, t: "Atención 24 horas, 365 días", h: "tel:+34623201011" },
   { Icono: Phone, t: "+34 623 201 011", h: "tel:+34623201011" },
   { Icono: Clock, t: "Lunes a viernes · 09:30–18:00" },
