@@ -1,8 +1,8 @@
-// Portada: titular corto + datos de contacto a la izquierda y el calendario de Cal.com en un marco de cristal oscuro a la derecha.
+// Portada: titular corto + datos de contacto a la izquierda y el formulario de consulta en un marco de cristal oscuro a la derecha.
 // El portátil interactivo vive justo debajo (PortatilBloque), como primera sección.
 import { Clock, MapPin, MessageCircle, Phone, Sparkles, Star } from "lucide-react";
-import Reserva from "@/components/Reserva";
-import { DIRECCION, MAPA, WA } from "@/lib/site";
+import FormularioPortada from "@/components/FormularioPortada";
+import { DIRECCION, MAPA, WA, PRIVACIDAD } from "@/lib/site";
 import Laptop from "./Laptop";
 
 type Dato = { Icono: typeof Star; t: string; h?: string; ancho?: boolean };
@@ -31,7 +31,7 @@ export default function Hero() {
             <span aria-hidden className="ss-w c ss-ent" style={d(0.42)}>para</span>{" "}
             <span aria-hidden className="ss-w d ss-ent" style={d(0.5)}>crecer</span>
           </h1>
-          <p className="ss-sub2h ss-ent" style={d(0.6)}>Reserva una asesoría gratuita de 30 minutos y vemos qué puedes automatizar.</p>
+          <p className="ss-sub2h ss-ent" style={d(0.6)}>Escríbenos o reserva una asesoría gratuita de 30 minutos y vemos qué puedes automatizar.</p>
           <ul className="ss-tarjetas">
             {DATOS.map(({ Icono, t, h, ancho }, i) => {
               const dentro = <><span className="ss-ico"><Icono size={17} aria-hidden /></span><span>{t}</span></>;
@@ -45,7 +45,7 @@ export default function Hero() {
             })}
           </ul>
         </div>
-        <div className="ss-cristal ss-ent" style={d(0.5)}><Reserva oscuro /></div>
+        <div className="ss-cristal ss-ent" style={d(0.5)}><FormularioPortada cita="#cita" privacidad={PRIVACIDAD} /></div>
       </div>
     </section>
   );

@@ -1,0 +1,27 @@
+.fport { --fport-ac:#8b5cf6; --fport-tinta:#fff; }
+.fport { display:flex; flex-direction:column; gap:12px; padding:26px 24px; color:#fff; text-align:left; }
+.fport .fport-titulo { margin:0; font-size:23px; font-weight:600; letter-spacing:-.02em; line-height:1.2; }
+.fport .fport-nota { margin:-6px 0 4px; font-size:14px; color:rgba(255,255,255,.62); }
+.fport-fila { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.fport label > span { display:block; margin-bottom:6px; font-size:12.5px; color:rgba(255,255,255,.72); }
+.fport input:not([type="checkbox"]), .fport textarea { width:100%; box-sizing:border-box; padding:12px 14px; font:inherit; font-size:14.5px; color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); border-radius:10px; outline:none; }
+.fport textarea { display:block; resize:vertical; }
+.fport input:focus, .fport textarea:focus { border-color:var(--fport-ac); box-shadow:0 0 0 3px color-mix(in srgb, var(--fport-ac) 30%, transparent); }
+.fport input.fport-trampa { position:absolute; left:-9999px; width:1px; height:1px; padding:0; opacity:0; }
+.fport label.fport-casilla { display:flex; align-items:center; gap:9px; margin:0; }
+.fport label.fport-casilla > span { margin:0; font-size:13px; color:rgba(255,255,255,.75); }
+.fport .fport-casilla input { width:15px; height:15px; flex-shrink:0; accent-color:var(--fport-ac); }
+.fport .fport-casilla a { color:#fff; text-decoration:underline; }
+.fport button { margin-top:4px; padding:14px 20px; font:inherit; font-size:15px; font-weight:600; color:var(--fport-tinta); background:var(--fport-ac); border:0; border-radius:10px; cursor:pointer; transition:filter .2s; }
+.fport button:hover { filter:brightness(1.08); }
+.fport button:disabled { opacity:.65; cursor:wait; }
+.fport .fport-error { margin:0; font-size:13px; color:#ffb4ae; }
+.fport a.fport-cita, .fport-hecho a { font-size:13px; text-align:center; color:rgba(255,255,255,.7); text-decoration:underline; text-underline-offset:3px; }
+.fport-hecho { align-items:center; justify-content:center; min-height:360px; text-align:center; }
+.fport-hecho strong { font-size:22px; }
+.fport-hecho span { color:rgba(255,255,255,.7); }
+@media (max-width:560px) {
+  .fport { padding:20px 14px; }
+  .fport-fila { grid-template-columns:1fr; }
+  .fport input:not([type="checkbox"]), .fport textarea { font-size:16px; } /* evita el zoom automático del móvil */
+}
