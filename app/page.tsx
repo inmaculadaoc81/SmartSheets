@@ -1,3 +1,4 @@
+import Resenas from "@/components/Resenas";
 import { Clock, MapPin, MessageCircle, Phone } from "lucide-react";
 import Reserva from "@/components/Reserva";
 import { Reveal } from "@/components/anim/Reveal";
@@ -25,6 +26,7 @@ export default function Home() {
       <Soluciones />
       <Beneficios />
       <Casos />
+      <Resenas />
       <Cierre />
 
       <section id="cita" className="ss-seccion">

@@ -183,12 +183,6 @@ export function Casos() {
         Lo que nos cuentan <em>las empresas</em>
       </Titulo>
       <Reveal y={30} blur><Carrusel casos={CASOS} /></Reveal>
-      <Reveal y={20} blur>
-        <div className="ss-resenas">
-          <div><b>Opiniones de clientes</b><p>Lee las reseñas reales de las empresas que ya confían en SmartSheets.</p></div>
-          <a href={MAPA} target="_blank" rel="noopener noreferrer" className="ss-btn ss-blanco ss-peq"><MapPin size={14} aria-hidden /> Ver reseñas en Google <ArrowUpRight size={14} aria-hidden /></a>
-        </div>
-      </Reveal>
     </section>
   );
 }
