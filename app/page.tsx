@@ -5,7 +5,7 @@ import { Reveal } from "@/components/anim/Reveal";
 import EnVista from "@/components/cr/EnVista";
 import Formulario from "@/components/cr/Formulario";
 import Hero, { PortatilBloque } from "@/components/ss/Hero";
-import { Beneficios, Casos, Cierre, Como, Marcas, Soluciones, Texto, Titulo } from "@/components/ss/Secciones";
+import { Beneficios, Cierre, Como, Marcas, Soluciones, Texto, Titulo } from "@/components/ss/Secciones";
 import { DIRECCION, MAPA, WA } from "@/lib/site";
 
 const DATOS = [
@@ -25,7 +25,6 @@ export default function Home() {
       <Como />
       <Soluciones />
       <Beneficios />
-      <Casos />
       <Resenas />
       <Cierre />
 
